@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Moments | Digital Diary</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Outfit:wght@300;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="scene">
+        <!-- Background Animation Layer -->
+        <div class="particles" id="particles"></div>
+
+        <div class="book-container" id="bookContainer">
+            <div class="book" id="book">
+                <!-- Cover Leaf -->
+                <div class="leaf" id="leaf1">
+                    <div class="page front cover">
+                        <div class="leather-bg"></div>
+                        <div class="cover-content">
+                            <h1>Our Moments</h1>
+                            <div class="polaroid-frame cover-photo">
+                                <img src="assets/cover_photo.jpg" alt="Cover Photo">
+                            </div>
+                            <p class="subtitle">A Journey Through Memories Ft.SHADANA</p>
+                            <div class="dry-flower" style="bottom: 20px; left: 20px; transform: rotate(-15deg);"></div>
+                            <div class="torn-paper"
+                                style="top: -20px; right: -20px; transform: rotate(10deg); width: 100px; height: 80px;">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="page back">
+                        <div class="paper-bg"></div>
+                        <div class="scrapbook-page">
+                            <div class="polaroid-frame tilted-left small">
+                                <img src="assets/inner_page_1.jpg" alt="Us Core">
+                                <div class="caption">Us Core</div>
+                                <div class="tape top-left"></div>
+                            </div>
+                            <div class="doodle flower top-right"></div>
+                            <div class="doodle butterfly bottom-left" style="animation-delay: 1s;"></div>
+                            <div class="dry-flower" style="top: 15%; right: 5%; transform: rotate(20deg);"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 1 Leaf -->
+                <div class="leaf" id="leaf2">
+                    <div class="page front">
+                        <div class="paper-bg"></div>
+                        <div class="scrapbook-page">
+                            <div class="torn-paper"
+                                style="top: 10%; left: -30px; transform: rotate(-5deg); z-index: 0;"></div>
+                            <div class="polaroid-frame tilted-right">
+                                <img src="assets/skin_care.jpg" alt="Skin caring">
+                                <div class="caption">Skin caring...</div>
+                                <div class="tape top-right"></div>
+                            </div>
+                            <div class="doodle leaf bottom-right"></div>
+                        </div>
+                    </div>
+                    <div class="page back">
+                        <div class="paper-bg"></div>
+                        <div class="scrapbook-page">
+                            <div class="polaroid-frame tilted-left">
+                                <img src="assets/twinning.jpg" alt="Twinning">
+                                <div class="caption">Twinning!!!</div>
+                                <div class="tape bottom-right"></div>
+                            </div>
+                            <div class="doodle stars bottom-left"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page 2 Leaf -->
+                <div class="leaf" id="leaf3">
+                    <div class="page front">
+                        <div class="paper-bg"></div>
+                        <div class="scrapbook-page">
+                            <div class="dry-flower" style="bottom: 30px; left: 40px; transform: rotate(15deg);"></div>
+                            <div class="polaroid-frame">
+                                <img src="assets/vibing.jpg" alt="Just Vibing">
+                                <div class="caption">Just Vibing...</div>
+                                <div class="tape top-left"></div>
+                            </div>
+                            <div class="doodle heart top-right"></div>
+                        </div>
+                    </div>
+                    <div class="page back">
+                        <div class="paper-bg"></div>
+                        <div class="scrapbook-page">
+                            <div class="polaroid-frame tilted-right small">
+                                <img src="assets/secrets.jpg" alt="Secrets">
+                                <div class="caption">I still remember ur secrets</div>
+                                <div class="tape top-right"></div>
+                            </div>
+                            <div class="polaroid-frame tilted-left small" style="margin-top: 20px;">
+                                <img src="assets/friendship.jpg" alt="Friendship">
+                                <div class="caption">I may forgot ur secrets</div>
+                                <div class="tape bottom-left"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="leaf" id="leaf4">
+                    <div class="page front">
+                        <div class="paper-bg"></div>
+                        <div class="scrapbook-page">
+                            <div class="polaroid-frame">
+                                <img src="assets/final_memory.jpg" alt="Final Memory">
+                                <div class="caption">But not you...<3</div>
+                                <div class="tape top-right"></div>
+                            </div>
+                            <div class="dry-flower" style="top: 20%; right: 10%; transform: rotate(-10deg);"></div>
+                            <div class="doodle butterfly bottom-left"></div>
+                        </div>
+                    </div>
+                    <div class="page back cover-back">
+                        <div class="leather-bg"></div>
+                        <div class="cover-content">
+                            <p class="the-end">Even though we’re in different colleges now, our memories still mean
+                                everything to me. I miss our laughter and moments. No matter the distance, you’ll
+                                always be my closest friend.Miss you Shadanaa<3</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controls (Hidden or subtle) -->
+            <div class="navigation">
+                <button id="prevBtn" class="nav-btn">← Previous</button>
+                <button id="nextBtn" class="nav-btn">Next →</button>
+            </div>
+        </div>
+
+        <!-- Audio Element -->
+        <audio id="pageTurnSound" src="https://www.soundjay.com/misc/sounds/page-flip-01a.mp3" preload="auto"></audio>
+
+        <script src="script.js"></script>
+</body>
+
+</html>
